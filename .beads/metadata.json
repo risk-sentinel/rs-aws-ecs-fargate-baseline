@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "rs_aws_ecs_fargate_baseline",
+  "project_id": "52855cc7-dc84-4be1-9711-8d13ef8f4985"
+}
